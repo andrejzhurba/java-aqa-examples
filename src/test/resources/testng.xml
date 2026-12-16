@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng.dtd">
+<suite name="java-aqa-examples" parallel="classes" thread-count="2">
+    <test name="API and UI smoke">
+        <classes>
+            <class name="com.andrejzhurba.aqa.api.ObjectApiTest"/>
+            <class name="com.andrejzhurba.aqa.ui.LoginTest"/>
+        </classes>
+    </test>
+</suite>
