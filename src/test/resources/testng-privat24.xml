@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng.dtd">
+<suite name="privat24-web-smoke" parallel="classes" thread-count="2">
+    <test name="Privat24 browser + public API">
+        <classes>
+            <class name="com.andrejzhurba.aqa.privat24.Privat24LoginUiTest"/>
+            <class name="com.andrejzhurba.aqa.privat24.PrivatBankPublicApiTest"/>
+        </classes>
+    </test>
+</suite>
