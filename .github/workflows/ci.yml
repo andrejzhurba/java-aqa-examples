@@ -15,6 +15,6 @@ jobs:
           distribution: temurin
           java-version: 17
       - name: Install Playwright browsers
-        run: mvn -q com.microsoft.playwright:playwright:1.49.0:run -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install --with-deps chromium"
-      - name: Run tests
-        run: mvn -B test
+        run: mvn -q org.codehaus.mojo:exec-maven-plugin:3.1.1:java -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install --with-deps chromium"
+      - name: Run Privat24 suite (UI + public API)
+        run: mvn -B test -Dsurefire.suiteXmlFiles=src/test/resources/testng-privat24.xml

@@ -62,7 +62,7 @@ mvn test -Dsurefire.suiteXmlFiles=src/test/resources/testng-privat24.xml
 
 ```bash
 # one-time browser install
-mvn com.microsoft.playwright:playwright:1.49.0:run -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install chromium"
+mvn org.codehaus.mojo:exec-maven-plugin:3.1.1:java -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install chromium"
 
 mvn test
 ```
