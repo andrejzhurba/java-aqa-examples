@@ -1,5 +1,7 @@
 # Java AQA Examples
 
+[![CI](https://github.com/andrejzhurba/java-aqa-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/andrejzhurba/java-aqa-examples/actions/workflows/ci.yml)
+
 Compact, runnable automation examples in Java: REST API tests with **REST Assured** and web UI tests with **Playwright Java**, executed by **TestNG** on public demo applications.
 
 ## Stack
